@@ -2,6 +2,11 @@
 
 스펙 단위 변경 기록. 형식: 날짜 · 스펙 · 요약 · 에이전트/작성자
 
+## 2026-11-21
+
+- **[next-security-patch-202611](./specs/next-security-patch-202611.md)** — Next.js와 `eslint-config-next`를 `15.5.29`로 업데이트하고 설치 버전 가드를 추가했다. 패치 전후 빌드와 로컬 GET 응답을 비교했다.
+  - 작성: Codex · 세션 2026-11-21
+
 ## 2026-06-12
 
 - **[security-hardening-202606](./specs/security-hardening-202606.md)** — 보안 강화 일괄 적용
